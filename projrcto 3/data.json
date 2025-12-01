@@ -1,0 +1,225 @@
+{
+    "users": [
+        {
+            "username": "admin",
+            "password": "admin123",
+            "role": "admin",
+            "name": "Admin Default"
+        },
+        {
+            "username": "monster",
+            "password": "monster",
+            "email": "monster.energy@gmail.com",
+            "name": "Monster Energy",
+            "role": "vendor",
+            "foto": "C:/Users/alexa/Downloads/monster-energy-logo-png_seeklogo-481922.png"
+        },
+        {
+            "username": "joao",
+            "password": "joao",
+            "email": "joao@gmail.com",
+            "name": "joao silva",
+            "role": "buyer",
+            "foto": "N/A"
+        },
+        {
+            "username": "lipton",
+            "password": "lipton",
+            "email": "lipton123@sapo.pt",
+            "name": "Lipton",
+            "role": "vendor",
+            "foto": "C:/Users/alexa/Downloads/images.png"
+        }
+    ],
+    "products": [
+        {
+            "codigo": "monster-001",
+            "nome": "Mango Loco",
+            "preco": 1.74,
+            "categoria": "Bebidas",
+            "imagem": "C:/Users/alexa/Downloads/monster_energy_mango_loco.png"
+        },
+        {
+            "codigo": "monster-002",
+            "nome": "Monster Ultra",
+            "preco": 1.74,
+            "categoria": "Bebidas",
+            "imagem": "C:/Users/alexa/Downloads/3426-energetico-monster-energy-ultra-lata-473ml.jpg"
+        },
+        {
+            "codigo": "lipton-001",
+            "nome": "Lipton Kombucha (Morango e Hortela)",
+            "preco": 1.49,
+            "categoria": "Bebidas",
+            "imagem": "C:/Users/alexa/Downloads/8019302-hero.jpg"
+        },
+        {
+            "codigo": "lipton-002",
+            "nome": "Lipton Kombucha (Manga e Maracuja)",
+            "preco": 1.49,
+            "categoria": "Bebidas",
+            "imagem": "C:/Users/alexa/Downloads/8019075-frente.jpg"
+        },
+        {
+            "codigo": "milka-001",
+            "nome": "Choco Mini Cookies",
+            "preco": 2.49,
+            "categoria": "Comida",
+            "imagem": "C:/Users/alexa/Downloads/7241948-frente.jpg"
+        }
+    ],
+    "invoices": [
+        {
+            "id": 1,
+            "data": "2025-11-23 02:52:39",
+            "vendedor": "lipton",
+            "itens": [
+                {
+                    "codigo": "monster-002",
+                    "nome": "Monster Ultra",
+                    "preco": 1.74,
+                    "qtd": 2
+                },
+                {
+                    "codigo": "monster-001",
+                    "nome": "Mango Loco",
+                    "preco": 1.74,
+                    "qtd": 3
+                }
+            ],
+            "total": 8.7
+        },
+        {
+            "id": 2,
+            "data": "2025-11-23 03:01:36",
+            "vendedor": "lipton",
+            "itens": [
+                {
+                    "codigo": "monster-002",
+                    "nome": "Monster Ultra",
+                    "preco": 1.74,
+                    "qtd": 1
+                },
+                {
+                    "codigo": "monster-001",
+                    "nome": "Mango Loco",
+                    "preco": 1.74,
+                    "qtd": 2
+                }
+            ],
+            "total": 5.22,
+            "total_sem_iva": 4.2439024390243905,
+            "iva": 0.9760975609756093
+        },
+        {
+            "id": 3,
+            "data": "2025-11-23 03:23:47",
+            "vendedor": "lipton",
+            "itens": [
+                {
+                    "codigo": "monster-002",
+                    "nome": "Monster Ultra",
+                    "preco": 1.74,
+                    "qtd": 2
+                },
+                {
+                    "codigo": "monster-001",
+                    "nome": "Mango Loco",
+                    "preco": 1.74,
+                    "qtd": 1
+                }
+            ],
+            "total": 5.22,
+            "total_sem_iva": 4.2439024390243905,
+            "iva": 0.9760975609756093
+        },
+        {
+            "id": 4,
+            "data": "2025-11-23 03:24:45",
+            "vendedor": "monster",
+            "itens": [
+                {
+                    "codigo": "monster-002",
+                    "nome": "Monster Ultra",
+                    "preco": 1.74,
+                    "qtd": 4
+                },
+                {
+                    "codigo": "monster-001",
+                    "nome": "Mango Loco",
+                    "preco": 1.74,
+                    "qtd": 1
+                }
+            ],
+            "total": 8.7,
+            "total_sem_iva": 7.073170731707316,
+            "iva": 1.626829268292683
+        },
+        {
+            "id": 5,
+            "data": "2025-11-23 03:30:58",
+            "vendedor": "admin",
+            "itens": [
+                {
+                    "codigo": "milka-001",
+                    "nome": "Choco Mini Cookies",
+                    "preco": 2.49,
+                    "qtd": 2
+                },
+                {
+                    "codigo": "lipton-002",
+                    "nome": "Lipton Kombucha (Manga e Maracuja)",
+                    "preco": 1.49,
+                    "qtd": 1
+                },
+                {
+                    "codigo": "monster-001",
+                    "nome": "Mango Loco",
+                    "preco": 1.74,
+                    "qtd": 1
+                }
+            ],
+            "total": 8.21,
+            "total_sem_iva": 6.674796747967481,
+            "iva": 1.5352032520325203
+        },
+        {
+            "id": 6,
+            "data": "2025-11-26 20:15:27",
+            "vendedor": "admin",
+            "itens": [
+                {
+                    "codigo": "lipton-002",
+                    "nome": "Lipton Kombucha (Manga e Maracuja)",
+                    "preco": 1.49,
+                    "qtd": 3
+                }
+            ],
+            "total": 4.47,
+            "total_sem_iva": 3.6341463414634143,
+            "iva": 0.8358536585365854
+        },
+        {
+            "id": 7,
+            "data": "2025-11-27 21:23:44",
+            "vendedor": "joao",
+            "itens": [
+                {
+                    "codigo": "lipton-002",
+                    "nome": "Lipton Kombucha (Manga e Maracuja)",
+                    "preco": 1.49,
+                    "qtd": 3
+                },
+                {
+                    "codigo": "lipton-001",
+                    "nome": "Lipton Kombucha (Morango e Hortela)",
+                    "preco": 1.49,
+                    "qtd": 1
+                }
+            ],
+            "total": 5.96,
+            "total_sem_iva": 4.845528455284553,
+            "iva": 1.114471544715447
+        }
+    ]
+}
