@@ -1,8 +1,7 @@
 # pages/recover_password_page.py
 from PyQt5.QtWidgets import QWidget, QDialog, QVBoxLayout, QLabel, QLineEdit, QPushButton, QMessageBox
 from PyQt5.QtCore import Qt
-# Importações dos módulos (ajustar conforme a sua estrutura de pastas)
-from data_manager import DataManager 
+from data_manager import DataManager # Corrigido
 from models.system_manager import generate_code, enviar_email_recuperacao 
 
 class JanelaResetPassword(QDialog):
